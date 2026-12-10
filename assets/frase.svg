@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="150" viewBox="0 0 640 150" role="img" aria-label="Falar é fácil. Me mostre o código. Linus Torvalds">
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-style:italic}.q{font-size:25px;fill:#c9d1d9}.m{font-size:40px;fill:#3fb950;font-style:normal;font-weight:700}.a{font-size:17px;fill:#c9d1d9;font-weight:600}</style>
+<rect x=".5" y=".5" width="639" height="149" rx="6" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="66"><tspan class="m">“</tspan><tspan class="q" dx="4" dy="-4">Falar é fácil. Me mostre o código.</tspan><tspan class="m" dx="4" dy="4">”</tspan></text>
+<text x="612" y="116" text-anchor="end" class="a">- Linus Torvalds</text>
+</svg>
