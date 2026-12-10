@@ -76,9 +76,3 @@
 <p align="center">
   <img src="assets/grafico-contribuicoes.svg" width="100%" alt="Contribuições dos últimos 31 dias">
 </p>
-
-## ✍️ Frase favorita
-
-<p align="center">
-  <img src="assets/frase.svg" alt="Falar é fácil. Me mostre o código. (Linus Torvalds)">
-</p>
